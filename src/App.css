@@ -1,0 +1,104 @@
+.dash-bar{
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  background-color: #d9cbf5;
+  height: 70px;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.1);
+  font-family:Arial, Helvetica, sans-serif;
+  position: fixed;
+  top:0;
+  left:0;
+  width: 100%;
+}
+.dash-bar p{
+  font-size: 40px;
+  font-style: italic;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  margin-right: 30px;
+  transition: font-size 0.3s ease;
+}
+.dash-bar p:hover{
+  font-size: 41px; 
+}
+.dash-bar button{
+  background-color: #583e74;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.dash-bar button:hover{
+  background-color: #7e5aa3;
+}
+.goals{
+  background-color: #f0e6ff;
+  padding: 20px;
+  width: 60%;
+  display: flex;
+  flex-direction: row;
+  min-height: 200px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.1);
+  gap: 20px;
+}
+.goals-header{
+  font-size: 30px;
+  color: #e3d6f0;
+  margin-bottom: 20px;
+  background: #583e74;
+  padding: 20px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+.goals-header:hover{
+  transform: scale(1.02);
+}
+.goals p{
+  font-size: 20px;
+  color: #f8e0f4;
+  margin-bottom: 10px;
+}
+.goals-input{
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.goals-input-container{
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+.goals-input input{
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  width: 300px;
+}
+.goals-input button{
+  background-color: #583e74;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.goals-input button:hover{
+  background-color: #7e5aa3;
+}
